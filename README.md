@@ -1,9 +1,9 @@
-# Downhill-V2-
+# Downhill
 
 A map of pollution burden and permitted industrial facilities across the nine
 counties of the San Francisco Bay Area.
 
-*Website: https://pod1308.github.io/Downhill-V2-/* 
+*Website: https://pod1308.github.io/Downhill/* 
 
 Click anywhere and it tells you which census tract you're in, every
 CalEnviroScreen percentile for that tract, the nearest permitted facility and
